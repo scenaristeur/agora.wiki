@@ -42,7 +42,7 @@ If you miss it or if you have already logged on a https://scenaristeur.github.io
 
 At the end of the configuration, you should see a structure like this one on your POD (this example show you structure & some data in each ) (followers, followning, liked are not ready, WIP).
 
-![agora_folders](https://github.com/scenaristeur/agora/blob/master/doc/agora_folder.png)
+![agora_folder](https://github.com/scenaristeur/agora/blob/master/doc/agora_folder.png)
 
 If you have any question or suggestion, feel free to ask on Solid Community Forum, or on Agora project repository.
 
