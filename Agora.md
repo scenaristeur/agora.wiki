@@ -1,12 +1,20 @@
-Agora
+# The DecentraliShare app !
 
-The DecentraliShare app !
-Agora is an POC to use ActivityPub (En) (Fr) on top of the Solid Platform.
+Agora is an POC to use ActivityPub ([EN](https://en.wikipedia.org/wiki/ActivityPub)) ([FR](https://fr.wikipedia.org/wiki/ActivityPub)) on top of the [Solid Platform](https://solidproject.org/).
 
 If you want to use Agora, you must configure your POD.
 
-Agora needs HIGH CONTROL to your POD to set authorizations on data created.
-Although Agora limits its interaction to a specific folder of your POD, if you don't want Agora to access your entire favorite POD, you can (CREATE A NEW POD)
+Agora needs HIGH CONTROL to your POD to set authorizations on data created. (Work in progress to limit access the the Agora folder instead of your entire POD).
+
+Although Agora limits its interaction to a specific folder of your POD, if you don't want Agora to access your entire favorite POD, you can create a new POD on one of this providers : 
+
+| Provider | Responsible for Domain Name and Terms | Responsible for Hosting | Location of Hosting |
+| -------- | ------------------------------------- | ----------------------- | ------------------- |
+| [https://solid.community](https://solid.community) | [Solid Forum](https://forum.solidproject.org/) | | | 
+| [https://inrupt.net](https://inrupt.net/) | [Inrupt, Inc.](https://inrupt.com/terms-of-service) | [Amazon](https://aws.amazon.com/) | USA |
+| [https://solidweb.org](https://solidweb.org) | | | |
+| [https://solid.authing.cn](https://solid.authing.cn) | [Authing](https://authing.cn/)	| [Tencent Cloud](https://cloud.tencent.com/) | 	China |
+
 
 To conform to ActivityPub, one user (you) must have two folders (inbox & outbox).
 We decided to put them in your /public/ folder in a /agora/ (old /shighl_test/) sub-folder (arbitrary for the moment & you can change it in the profil/config panel).
