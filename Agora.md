@@ -50,4 +50,4 @@ Last, but not least : if you install Agora on your device, you can use it as a "
 
 If all is OK for you, return to [Agora App](https://scenaristeur.github.io/agora) and Login.
 
-If you want to know more, look at the [Data](https://github.com/scenaristeur/agora/wiki/Data-Structure)
+If you want to know more, look at the [Data-Structure](https://github.com/scenaristeur/agora/wiki/Data-Structure)
