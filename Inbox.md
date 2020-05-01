@@ -1,1 +1,1 @@
-inbox_acl
+![inbox_acl](https://github.com/scenaristeur/agora/blob/master/src/doc/inbox_acl.png)
