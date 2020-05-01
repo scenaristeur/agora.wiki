@@ -44,7 +44,7 @@ At the end of the configuration, you should see a structure like this one on you
 
 ![agora_folder](https://github.com/scenaristeur/agora/blob/master/doc/agora_folder.png)
 
-If you have any question or suggestion, feel free to ask on Solid Community Forum, or on Agora project repository.
+If you have any question or suggestion, feel free to ask on [Solid Community Forum](https://forum.solidproject.org/), or on [Agora project repository](https://github.com/scenaristeur/agora/issues).
 
 Last, but not least : if you install Agora on your device, you can use it as a "Share with..." app... ;-)
 
