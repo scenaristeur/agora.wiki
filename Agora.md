@@ -17,7 +17,7 @@ Although Agora limits its interaction to a specific folder of your POD, if you d
 
 
 To conform to ActivityPub, one user (you) must have two folders (inbox & outbox).
-We decided to put them in your /public/ folder in a /agora/ (old /shighl_test/) sub-folder (arbitrary for the moment & you can change it in the profil/config panel).
+We decided to put them in your /public/agora/ folder.
 
 In that /agora/ folders there is an "index.ttl" file that reference "inbox" & "outbox" folders & that is referenced in your publicTypeIndex as a Agora instance.
 
@@ -40,7 +40,7 @@ If you miss it or if you have already logged on a https://scenaristeur.github.io
 
 ![trustedApps](https://github.com/scenaristeur/agora/blob/master/doc/trustedApps.png)
 
-At the end of the configuration, you should see a structure like this one on your POD (this example show you structure & some data in each ) (shighl_test has been replaced by agora / followers, followning, liked are not ready, WIP).
+At the end of the configuration, you should see a structure like this one on your POD (this example show you structure & some data in each ) (followers, followning, liked are not ready, WIP).
 
 ![agora_folders](https://github.com/scenaristeur/agora/blob/master/doc/agora_folder.png)
 
