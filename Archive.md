@@ -74,3 +74,6 @@ https://github.com/CodeSeven/toastr
 
 # ldflex-query, solid context
 https://github.com/solid/context/blob/master/context.json
+
+# groups 
+https://zenomt.zenomt.com/testauth/
