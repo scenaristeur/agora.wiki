@@ -75,5 +75,65 @@ https://github.com/CodeSeven/toastr
 # ldflex-query, solid context
 https://github.com/solid/context/blob/master/context.json
 
-# groups 
+# groups
+https://github.com/solid/web-access-control-spec#groups-of-agents
+
+https://forum.solidproject.org/t/solid-groups-app/2932
+
 https://zenomt.zenomt.com/testauth/
+
+
+https://spoggy-test2.solid.community/public/group-listing.ttl
+```
+# Contents of https://alice.example.com/work-groups
+@prefix    acl:  <http://www.w3.org/ns/auth/acl#>.
+@prefix     dc:  <http://purl.org/dc/elements/1.1/>.
+@prefix  vcard:  <http://www.w3.org/2006/vcard/ns#>.
+@prefix    xsd:  <http://www.w3.org/2001/XMLSchema#>.
+
+<#Accounting>
+    a                vcard:Group;
+    vcard:hasUID     <urn:uuid:8831CBAD-1111-2222-8563-F0F4787E5398:ABGroup>;
+    dc:created       "2013-09-11T07:18:19+0000"^^xsd:dateTime;
+    dc:modified      "2015-08-08T14:45:15+0000"^^xsd:dateTime;
+
+    # Accounting group members:
+    vcard:hasMember  <https://bob.example.com/profile/card#me>;
+    vcard:hasMember  <https://candice.example.com/profile/card#me>.
+
+<#Management>
+    a                vcard:Group;
+    vcard:hasUID     <urn:uuid:8831CBAD-3333-4444-8563-F0F4787E5398:ABGroup>;
+
+    # Management group members:
+    vcard:hasMember  <https://deb.example.com/profile/card#me>.
+```
+
+https://spoggy-test2.solid.community/public/shared-file1.acl
+```
+@prefix : <#>.
+@prefix n0: <http://www.w3.org/ns/auth/acl#>.
+@prefix pub: <./>.
+@prefix c: </profile/card#>.
+
+:ControlReadWrite
+    a n0:Authorization;
+    n0:accessTo pub:shared-file1;
+    n0:agent c:me;
+    n0:mode n0:Control, n0:Read, n0:Write.
+
+:folks
+    a n0:Authorization;
+     n0:accessTo pub:shared-file1;
+    n0:agentGroup <group-listing.ttl#us>;
+    n0:default <./> ;
+    n0:mode n0:Read, n0:Write.
+
+```
+
+
+
+
+
+# Public Key
+https://github.com/solid/solid-spec/blob/master/solid-webid-profiles.md#public-key-certificates
