@@ -12,7 +12,7 @@ Although Agora limits its interaction to a specific folder of your POD, if you d
 | -------- | ------------------------------------- | ----------------------- | ------------------- |
 | [https://solid.community](https://solid.community) | [Solid Forum](https://forum.solidproject.org/) | | | 
 | [https://inrupt.net](https://inrupt.net/) | [Inrupt, Inc.](https://inrupt.com/terms-of-service) | [Amazon](https://aws.amazon.com/) | USA |
-| [https://solidweb.org](https://solidweb.org) | [ewingson](https://forum.solidproject.org/t/pod-providers-how-to/1748) | | |
+| [https://solidweb.org](https://solidweb.org) | [ewingson](https://forum.solidproject.org/t/pod-providers-how-to/1748) | [Hosteurope] (https://www.hosteurope.de/) | Germany |
 | [https://solid.authing.cn](https://solid.authing.cn) | [Authing](https://authing.cn/)	| [Tencent Cloud](https://cloud.tencent.com/) | 	China |
 | [https://solid.open.ac.uk/](https://solid.open.ac.uk/) | [The Open University](http://www.open.ac.uk/) | | |
 
